@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Calendar.Shared/Calendar.Shared.csproj" />
+  <Project Path="Calendar.Web/Calendar.Web.csproj" />
+  <Project Path="Calendar/Calendar.csproj" />
+</Solution>
